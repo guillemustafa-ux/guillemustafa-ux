@@ -21,6 +21,7 @@ Pine Script v6 indicators and strategies, backtest audits in Python, broker exec
 | [Seasonality vs Shuffled Calendar](https://www.tradingview.com/script/5RcwXxp7-Seasonality-vs-Shuffled-Calendar-Is-the-Best-Month-Real/) | Tests the best month or weekday against a shuffled calendar | [seasonality-shuffle](https://github.com/guillemustafa-ux/seasonality-shuffle) |
 | [Session DST Audit](https://www.tradingview.com/script/EMa1CDGm-Session-DST-Audit-Does-a-Fixed-Offset-Session-Drift/) | Checks one session string in a DST-aware zone and a fixed offset, and counts the bars each one misses or adds | [session-dst-audit](https://github.com/guillemustafa-ux/session-dst-audit) |
 | [Data Age](https://www.tradingview.com/script/txAVsq9Y-Data-Age-How-Old-Is-the-Value-request-security-Returns/) | Measures how old the value `request.security` returns is for up to three symbols, and counts the bars where it was carried forward | [request-data-age](https://github.com/guillemustafa-ux/request-data-age) |
+| [Confluence Scorecard](https://www.tradingview.com/script/oqAIpNH6-Confluence-Scorecard-Signals-Graded-Against-a-Base-Rate/) | Seven-vote confluence overlay whose BUY and SELL signals are graded against a base rate, with a Wilson 95% interval and a verdict | [confluence-scorecard](https://github.com/guillemustafa-ux/confluence-scorecard) |
 
 All scripts on TradingView: [GuilleMustafa](https://www.tradingview.com/u/GuilleMustafa/)
 
